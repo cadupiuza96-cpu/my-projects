@@ -1,0 +1,41 @@
+<?php include_once 'includes/headerestudante.inc.php' ?>
+
+
+<div class="row container">
+<div class="col s12">    
+<h5 class="light">Turmas Consulta</h5><hr>
+
+<table class="striped">
+
+   
+
+<div class="panel-body"> 
+					<div align="center">
+					<p class="clearfix">
+						<img src="imagens/download (4).png" class="img-responsive" id="logo" alt="responsive image" width="180">
+            <h5><a href="login_tela_diretor.php" class="dropdown-toggle" data-toggle="dropdown">Voltar<span class="caret"></span><span style="font-size:16px;" class="pull-right hidden-xs showopacity glyphicon glyphicon-user"></span></a></h5> 
+					</p>
+					</div></legend>
+
+
+<thead>
+
+
+<tr>
+   <th>Codigo</th>
+   <th>Nome da Turma</th>
+   <th>Numero da Turma</th>
+   <th>Classe</th>
+
+  </tr>
+</thead>
+<tbody>
+<?php
+  include_once 'read_turma.php';
+  ?>
+  </tbody>
+</table>
+</div>
+</div>
+
+<?php include_once 'includes/footer_turma.inc.php' ?>
